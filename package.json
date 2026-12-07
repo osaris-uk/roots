@@ -12,6 +12,14 @@
     "inertia",
     "vite"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/osaris-uk/roots.git"
+  },
+  "homepage": "https://github.com/osaris-uk/roots#readme",
+  "bugs": {
+    "url": "https://github.com/osaris-uk/roots/issues"
+  },
   "packageManager": "pnpm@11.17.0",
   "engines": {
     "node": ">=18"
