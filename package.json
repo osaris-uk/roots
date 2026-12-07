@@ -1,6 +1,6 @@
 {
   "name": "@osaris-uk/roots",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A drop-in replacement for Ziggy: Laravel named routes for TypeScript, tree-shaken at build time by Vite.",
   "license": "MIT",
   "type": "module",
