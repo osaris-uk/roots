@@ -1,0 +1,68 @@
+{
+  "fixture": {
+    "routes": 18,
+    "roots": {
+      "totalGz": 65424,
+      "routingGz": 1948,
+      "names": 5,
+      "routesUsed": 10
+    },
+    "ziggy": {
+      "totalGz": 70167,
+      "routingGz": 6691,
+      "names": 18,
+      "routesUsed": 18
+    },
+    "adminRoutes": 3
+  },
+  "synthetic": [
+    {
+      "routes": 50,
+      "used": 10,
+      "roots": {
+        "totalGz": 1369,
+        "routingGz": 1287,
+        "names": 1,
+        "routesUsed": 10
+      },
+      "ziggy": {
+        "totalGz": 7233,
+        "routingGz": 7151,
+        "names": 50,
+        "routesUsed": 50
+      }
+    },
+    {
+      "routes": 500,
+      "used": 24,
+      "roots": {
+        "totalGz": 1492,
+        "routingGz": 1409,
+        "names": 1,
+        "routesUsed": 24
+      },
+      "ziggy": {
+        "totalGz": 10967,
+        "routingGz": 10884,
+        "names": 500,
+        "routesUsed": 500
+      }
+    },
+    {
+      "routes": 2000,
+      "used": 24,
+      "roots": {
+        "totalGz": 1492,
+        "routingGz": 1409,
+        "names": 1,
+        "routesUsed": 24
+      },
+      "ziggy": {
+        "totalGz": 21654,
+        "routingGz": 21571,
+        "names": 2000,
+        "routesUsed": 2000
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": "@osaris-uk/roots",
+  "version": "0.1.0",
+  "description": "A drop-in replacement for Ziggy: Laravel named routes for TypeScript, tree-shaken at build time by Vite.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "laravel",
+    "routes",
+    "ziggy",
+    "ziggy-alternative",
+    "inertia",
+    "vite"
+  ],
+  "packageManager": "pnpm@11.17.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "bin": {
+    "roots": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "php",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./runtime": {
+      "types": "./dist/runtime.d.ts",
+      "default": "./dist/runtime.js"
+    },
+    "./vite": {
+      "types": "./dist/vite.d.ts",
+      "default": "./dist/vite.js"
+    },
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "default": "./dist/vue.js"
+    },
+    "./php/manifest.php": "./php/manifest.php",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:php": "cd fixtures/laravel-app && php artisan test",
+    "test:unit": "vitest run tests/unit",
+    "test:fixture": "vitest run tests/fixture",
+    "bench": "node scripts/bench.mjs",
+    "prepublishOnly": "pnpm build && pnpm test"
+  },
+  "peerDependencies": {
+    "vite": ">=5",
+    "vue": ">=3.3",
+    "@inertiajs/vue3": ">=1"
+  },
+  "peerDependenciesMeta": {
+    "vue": {
+      "optional": true
+    },
+    "@inertiajs/vue3": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "acorn": "^8.15.0",
+    "magic-string": "^1.4.5",
+    "picomatch": "^4.0.2"
+  },
+  "devDependencies": {
+    "@types/estree": "^1.0.8",
+    "@types/node": "^24.0.0",
+    "@types/picomatch": "^4.0.0",
+    "happy-dom": "^21.0.4",
+    "tsdown": "^0.23.0",
+    "typescript": "^6.0.0",
+    "vite": "^8.0.0",
+    "vitest": "^5.0.0",
+    "vue": "^3.5.0",
+    "ziggy-js": "^2.7.0"
+  }
+}
