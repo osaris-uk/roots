@@ -6,7 +6,7 @@
  *
  * Same source files built twice. The Ziggy build aliases `@osaris-uk/roots` to a
  * shim over `ziggy-js` and inlines the full route list in Ziggy's own format
- * (what `php artisan ziggy:generate` emits) — exactly what a Ziggy app ships.
+ * (what `php artisan ziggy:generate` emits), which is exactly what a Ziggy app ships.
  */
 import { mkdirSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join, relative, resolve } from 'node:path'

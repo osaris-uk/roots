@@ -24,7 +24,7 @@ const roots = (name: string | null, params: Record<string, unknown> = {}) => ({
 
 const Probe = defineComponent({
   setup() {
-    // Compiled form of is('posts.*') — what the plugin emits for literal patterns.
+    // Compiled form of is('posts.*'), which is what the plugin emits for literal patterns.
     return () => h('p', `${current() ?? '-'}|${is('posts.*')}|${t((n) => n.startsWith('posts.'), { post: 'a' })}`)
   },
 })

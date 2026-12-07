@@ -20,7 +20,7 @@ export interface RootsOptions {
   /**
    * Non-literal route names. `'error'` (default) fails the build, `'warn'` leaves
    * the call to throw at runtime, an array of patterns ships a hashed lookup
-   * table with only the matching routes — imported only where dynamic calls exist.
+   * table with only the matching routes, imported only where dynamic calls exist.
    */
   dynamic?: DynamicMode
   /** Path to a pre-generated manifest JSON (Docker / no-PHP builds). Never put it in `public/`. */
@@ -38,7 +38,7 @@ export interface RootsOptions {
   defaults?: string[]
   /** Leak guard: per Vite entry, route patterns that must never be reachable from it. */
   entries?: Record<string, { forbid?: string[] }>
-  /** Where to write the per-chunk report (names included — don't deploy it), or `false`. Default `roots-report.json`. */
+  /** Where to write the per-chunk report (it includes route names, so don't deploy it), or `false`. Default `roots-report.json`. */
   report?: string | false
 }
 

@@ -1,7 +1,7 @@
 <?php
 
 /**
- * roots — route manifest generator.
+ * roots route manifest generator.
  *
  * Run from the Laravel application root:
  *

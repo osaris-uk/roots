@@ -5,8 +5,8 @@ import { __configured, __setResolver } from '../runtime/index'
 export interface RootsVueOptions {
   /**
    * The initial Inertia page (`props.initialPage` in `createInertiaApp`'s
-   * `setup`). Optional on the client — the plugin reads Inertia's reactive
-   * `$page` — but recommended for SSR.
+   * `setup`). Optional on the client, since the plugin reads Inertia's reactive
+   * `$page`, but recommended for SSR.
    */
   page?: { props?: Record<string, any> } | null
   /** Shared prop name. Default `'roots'`. */

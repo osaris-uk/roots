@@ -5,7 +5,7 @@ import { parseArgs } from 'node:util'
 import { generateTypes } from '../types/codegen'
 import { loadManifestSync } from '../vite/manifest'
 
-const HELP = `roots — Laravel named routes for Vite
+const HELP = `roots: Laravel named routes for Vite
 
 Usage:
   roots manifest [--cwd <dir>] [--php <bin>] [--out <file>]

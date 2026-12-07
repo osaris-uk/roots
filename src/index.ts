@@ -89,7 +89,7 @@ export const route = routeImpl as {
   <N extends RouteName>(name: N, ...args: RouteArgs<N>): string
 }
 
-/** Current route name, or — with a pattern — whether it matches (Ziggy compat for `is()`). */
+/** Current route name, or, given a pattern, whether it matches (Ziggy compat for `is()`). */
 export const current = currentImpl as {
   (): string | undefined
   (pattern: RoutePattern | RoutePattern[], params?: Params | readonly unknown[] | ParamValue | null): boolean
