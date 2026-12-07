@@ -66,12 +66,12 @@
     "test:unit": "vitest run tests/unit",
     "test:fixture": "vitest run tests/fixture",
     "bench": "node scripts/bench.mjs",
-    "prepublishOnly": "pnpm build && pnpm test"
+    "prepublishOnly": "npm run build && npm test"
   },
   "peerDependencies": {
+    "@inertiajs/vue3": ">=1",
     "vite": ">=5",
-    "vue": ">=3.3",
-    "@inertiajs/vue3": ">=1"
+    "vue": ">=3.3"
   },
   "peerDependenciesMeta": {
     "vue": {
