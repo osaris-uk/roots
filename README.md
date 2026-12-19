@@ -1,8 +1,8 @@
 # roots
 
-**A drop-in replacement for Ziggy, not an add-on. Uninstall Ziggy when you switch.**
+**A drop-in replacement for Ziggy, not an add-on.**
 
-Unofficial, and not affiliated with Tighten or the Ziggy project.
+Not affiliated with Tighten or the Ziggy project.
 
 roots gives you Laravel named routes in TypeScript with the same API as Ziggy (`route()`, `current()`, `is()`, `route().has()`), but the routes are resolved by Vite when you build. Your bundle only contains the routes your code actually uses, as plain URLs. The route table and route names never ship.
 
